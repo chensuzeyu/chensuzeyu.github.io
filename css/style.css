@@ -155,6 +155,18 @@ a:hover { opacity: 0.75; }
 }
 .research-interests li { margin-bottom: 10px; font-size: 17px; }
 
+/* News */
+.news-item {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  align-items: baseline;
+  gap: 4px 20px;
+  margin: 0;
+  font-size: 17px;
+}
+.news-item a { color: #205b98; }
+.news-item strong, .paper-meta strong { color: #174677; white-space: nowrap; }
+
 /* Experience */
 .news-section .section-title { margin-bottom: 24px; }
 .news-section ul { padding-left: 24px; margin: 12px 0 0; }
@@ -286,6 +298,7 @@ a:hover { opacity: 0.75; }
 }
 
 @media (max-width: 720px) {
+  .news-item { grid-template-columns: 1fr; }
   .sidebar {
     position: static;
     width: 100%;
